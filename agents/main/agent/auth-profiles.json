@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "profiles": {
+    "ollama:default": {
+      "type": "api_key",
+      "provider": "ollama",
+      "key": "ollama"
+    }
+  },
+  "lastGood": {
+    "ollama": "ollama:default"
+  },
+  "usageStats": {
+    "ollama:default": {
+      "lastUsed": 1771431949230,
+      "errorCount": 0
+    }
+  }
+}

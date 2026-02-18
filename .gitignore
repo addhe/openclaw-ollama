@@ -1,0 +1,11 @@
+# Sensitive files - never commit these
+openclaw.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+*~
